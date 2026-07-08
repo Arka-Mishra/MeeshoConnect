@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-meesho-purple: #9F2089;
+  --color-meesho-purple-light: #C13584;
+  --color-meesho-purple-dark: #6E1560;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: #faf7fb;
+}
+
+::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #d9c3d6;
+  border-radius: 10px;
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }

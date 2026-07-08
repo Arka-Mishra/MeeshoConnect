@@ -1,0 +1,10 @@
+{
+  "name": "meeshoconnect",
+  "private": true,
+  "version": "1.0.0",
+  "description": "MeeshoConnect - internal social platform for Meesho employees",
+  "scripts": {
+    "build": "cd frontend && npm install && npm run build && cd ../backend && npm install",
+    "start": "node backend/server.js"
+  }
+}
